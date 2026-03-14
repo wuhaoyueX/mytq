@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>满韵汤泉 - 登录</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-pattern-bottom-left"></div>
+    <div class="bg-pattern-bottom-right"></div>
+
+ 
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="../images/logo.png" alt="敦煌壁画" width="40">
+                <span>满韵汤泉</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="gallery.html">汤泉特色</a></li>
+                <li><a href="about.html">特色产品</a></li>
+                <li><a href="login.html" class="active">登录</a></li>
+                <li><a href="register.html">注册</a></li>
+            </ul>
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="搜索汤泉...">
+                <button class="search-btn">搜索</button>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="login-section">
+        <div class="container">
+            <div class="login-container">
+   
+                <div class="login-image">
+                    <div class="image-overlay">
+                        <h3>满韵汤泉 · 千年传承</h3>
+                        <p>登录后可查看汤泉内容</p>
+                        
+                    </div>
+                    <img src="../picture/登录.png" alt="敦煌壁画">
+                </div>
+
+  
+                <div class="login-form">
+    
+                    <div class="form-header">
+                        <div class="decor-line left"></div>
+                        <h2>用户登录</h2>
+                        <div class="decor-line right"></div>
+                    </div>
+
+                    <form>
+                        <div class="form-group">
+                            <label for="username">
+                                用户名
+                            </label>
+                            <input type="text" id="username" name="username" required placeholder="请输入用户名">
+                        </div>
+                        <div class="form-group">
+                            <label for="password">
+                                 密码
+                            </label>
+                            <input type="password" id="password" name="password" required placeholder="请输入密码">
+                        </div>
+
+            
+                        <div class="form-group verify-code">
+                            <div class="verify-left">
+                                <label for="verify">
+                                    验证码
+                                </label>
+                                <input type="text" id="verify" name="verify" required placeholder="请输入验证码">
+                            </div>
+                            <div class="verify-right">
+                                <button type="button" class="verify-btn">获取验证码</button>
+                            </div>
+                        </div>
+
+                        <div class="form-options">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="remember"> 记住我（7天）
+                            </label>
+                            <a href="#" class="forgot-password">忘记密码?</a>
+                        </div>
+
+                        <div class="other-login">
+                            <p class="divider-text">其他登录方式</p>
+                            <div class="login-icons">
+                                <a href="#" class="login-icon wechat">微信登录</a>
+                                <a href="#" class="login-icon qq">QQ登录</a>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn login-btn">登录</button>
+                        <div class="register-link">
+                            <img src="../images/small-pattern.png" alt="装饰" class="link-decor">
+                            <p>还没有账号? <a href="register.html">立即注册</a></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-links">
+                <a href="index.html">首页</a>
+                <a href="gallery.html">汤泉特色</a>
+                <a href="about.html">特色产品</a>
+                <a href="login.html">登录</a>
+                <a href="register.html">注册</a>
+            </div>
+            <div class="contact-info">
+                <p>联系我们：info@tangquan.com</p>
+                <p>电话：+86 123 4567 8910</p>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 满韵汤泉网 版权所有</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
